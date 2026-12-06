@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b9eb653f-c40d-4791-a1db-3944ce3f98ee",
+  "path": "feature-2",
+  "path_key": "feature-2",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/aiblueprinthq/ai-blueprint",
+    "subpath": ".claude\\skills\\feature",
+    "branch": null
+  }
+}

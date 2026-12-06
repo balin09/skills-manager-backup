@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "97e2382e-d963-41a6-8614-ba13d3125aa6",
+  "path": "backend-conventions",
+  "path_key": "backend-conventions",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

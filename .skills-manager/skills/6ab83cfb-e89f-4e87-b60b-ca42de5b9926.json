@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6ab83cfb-e89f-4e87-b60b-ca42de5b9926",
+  "path": "rollback",
+  "path_key": "rollback",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/aiblueprinthq/ai-blueprint",
+    "subpath": ".agents\\skills\\rollback",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8bdf4fd1-6b47-4708-b127-b0ef266cee9e",
+  "path": "check",
+  "path_key": "check",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/aiblueprinthq/ai-blueprint",
+    "subpath": ".agents\\skills\\check",
+    "branch": null
+  }
+}

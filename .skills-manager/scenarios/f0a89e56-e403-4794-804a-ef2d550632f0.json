@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "scenario_id": "f0a89e56-e403-4794-804a-ef2d550632f0",
+  "name": "super-board",
+  "description": "super-board",
+  "icon": "flask-conical",
+  "sort_order": 999
+}

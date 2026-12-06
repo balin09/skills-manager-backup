@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0e0271e9-d315-459b-bb92-1e7d0b59a1c0",
+  "path": "project-workflow-analysis-blueprint-generator",
+  "path_key": "project-workflow-analysis-blueprint-generator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "github/awesome-copilot/project-workflow-analysis-blueprint-generator",
+    "subpath": "skills\\project-workflow-analysis-blueprint-generator",
+    "branch": null
+  }
+}

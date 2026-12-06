@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a4f8d892-71ea-416c-93a6-96ad87366b5d",
+  "path": "codebase-wiki",
+  "path_key": "codebase-wiki",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "inkeep/open-knowledge-skills/codebase-wiki",
+    "subpath": "skills\\starter-packs\\codebase-wiki\\codebase-wiki",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a31d36c1-97fd-4f4b-a1d8-95e0bae38682",
+  "path": "resume-version-manager",
+  "path_key": "resume-version-manager",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "paramchoudhary/resumeskills/resume-version-manager",
+    "subpath": "skills\\resume-version-manager",
+    "branch": null
+  }
+}

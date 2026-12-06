@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "94d970de-f02c-4aa8-97f6-922a3d42d2f6",
+  "path": "super-qa",
+  "path_key": "super-qa",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/EricTechPro/super-board",
+    "subpath": "skills\\super-qa",
+    "branch": null
+  }
+}

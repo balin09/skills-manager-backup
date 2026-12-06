@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0e2f9502-1522-4f0e-8ac3-31146cdc352c",
+  "path": "discovery",
+  "path_key": "discovery",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/aiblueprinthq/ai-blueprint",
+    "subpath": ".agents\\skills\\discovery",
+    "branch": null
+  }
+}

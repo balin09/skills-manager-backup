@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b9dd1a90-108d-44ea-af10-1e75e4cbbed0",
+  "path": "explain-code",
+  "path_key": "explain-code",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "zbruhnke/claude-code-starter/explain-code",
+    "subpath": ".claude\\skills\\explain-code",
+    "branch": null
+  }
+}

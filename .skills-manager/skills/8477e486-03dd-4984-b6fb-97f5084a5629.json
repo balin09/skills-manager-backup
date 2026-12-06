@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8477e486-03dd-4984-b6fb-97f5084a5629",
+  "path": "orch-add-feature",
+  "path_key": "orch-add-feature",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "affaan-m/ecc/orch-add-feature",
+    "subpath": "skills\\orch-add-feature",
+    "branch": null
+  }
+}

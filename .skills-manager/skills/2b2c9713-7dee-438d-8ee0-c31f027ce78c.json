@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2b2c9713-7dee-438d-8ee0-c31f027ce78c",
+  "path": "resume-tailor",
+  "path_key": "resume-tailor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "paramchoudhary/resumeskills/resume-tailor",
+    "subpath": "skills\\resume-tailor",
+    "branch": null
+  }
+}

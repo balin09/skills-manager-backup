@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dfd11701-e37d-4003-af76-5ee69162c9e7",
+  "path": "crmecg-audit",
+  "path_key": "crmecg-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

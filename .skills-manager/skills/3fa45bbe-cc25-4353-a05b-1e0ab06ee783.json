@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3fa45bbe-cc25-4353-a05b-1e0ab06ee783",
+  "path": "resume-tailor-2",
+  "path_key": "resume-tailor-2",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "claude-office-skills/skills/resume-tailor",
+    "subpath": "resume-tailor",
+    "branch": null
+  }
+}

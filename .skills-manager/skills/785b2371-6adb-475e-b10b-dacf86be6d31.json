@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "785b2371-6adb-475e-b10b-dacf86be6d31",
+  "path": "prototype-3",
+  "path_key": "prototype-3",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/aiblueprinthq/ai-blueprint",
+    "subpath": ".claude\\skills\\prototype",
+    "branch": null
+  }
+}

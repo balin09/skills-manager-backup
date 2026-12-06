@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "327acd53-9c5f-4330-aab6-39a21c4a140f",
+  "path": "git-sync",
+  "path_key": "git-sync",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/EricTechPro/super-board",
+    "subpath": "skills\\git-sync",
+    "branch": null
+  }
+}

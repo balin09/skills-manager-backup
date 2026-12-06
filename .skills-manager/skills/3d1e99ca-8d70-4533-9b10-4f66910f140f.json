@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3d1e99ca-8d70-4533-9b10-4f66910f140f",
+  "path": "oo-component-documentation",
+  "path_key": "oo-component-documentation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "github/awesome-copilot/oo-component-documentation",
+    "subpath": "skills\\oo-component-documentation",
+    "branch": null
+  }
+}

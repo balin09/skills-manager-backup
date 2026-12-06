@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "42cb2a28-394a-4825-99e8-f9e301eb6c4d",
+  "path": "codebase-to-course",
+  "path_key": "codebase-to-course",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "zarazhangrui/codebase-to-course/codebase-to-course",
+    "subpath": null,
+    "branch": null
+  }
+}

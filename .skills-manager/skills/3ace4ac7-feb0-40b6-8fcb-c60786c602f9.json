@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3ace4ac7-feb0-40b6-8fcb-c60786c602f9",
+  "path": "laravel-tdd",
+  "path_key": "laravel-tdd",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "affaan-m/ecc/laravel-tdd",
+    "subpath": "skills\\laravel-tdd",
+    "branch": null
+  }
+}

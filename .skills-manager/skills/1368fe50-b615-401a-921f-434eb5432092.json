@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1368fe50-b615-401a-921f-434eb5432092",
+  "path": "write-crmecg-tests",
+  "path_key": "write-crmecg-tests",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

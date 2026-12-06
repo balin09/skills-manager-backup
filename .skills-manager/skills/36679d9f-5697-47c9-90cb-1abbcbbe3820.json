@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "36679d9f-5697-47c9-90cb-1abbcbbe3820",
+  "path": "architecture-blueprint-generator",
+  "path_key": "architecture-blueprint-generator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "github/awesome-copilot/architecture-blueprint-generator",
+    "subpath": "skills\\architecture-blueprint-generator",
+    "branch": null
+  }
+}

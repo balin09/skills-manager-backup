@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "06793a28-b9da-4c77-a8e8-44e94b488ff9",
+  "path": "visual",
+  "path_key": "visual",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/EricTechPro/super-board",
+    "subpath": "skills\\visual",
+    "branch": null
+  }
+}

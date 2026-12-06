@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4e83863a-47df-4482-815d-5727609c5378",
+  "path": "understand",
+  "path_key": "understand",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "egonex-ai/understand-anything/understand",
+    "subpath": "understand-anything-plugin\\skills\\understand",
+    "branch": null
+  }
+}

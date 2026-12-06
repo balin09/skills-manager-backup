@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d9cd8ddb-d2f9-43c9-9c71-55649f059527",
+  "path": "refactor",
+  "path_key": "refactor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "github/awesome-copilot/refactor",
+    "subpath": "skills\\refactor",
+    "branch": null
+  }
+}

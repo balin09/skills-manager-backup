@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c13f705b-5b2d-401f-ac47-c4ac32b47cc6",
+  "path": "arc42-documentation",
+  "path_key": "arc42-documentation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "oocx/tfplan2md/arc42-documentation",
+    "subpath": ".agents\\skills\\arc42-documentation",
+    "branch": null
+  }
+}

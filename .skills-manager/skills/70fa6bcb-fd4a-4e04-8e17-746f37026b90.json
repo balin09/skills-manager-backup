@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "70fa6bcb-fd4a-4e04-8e17-746f37026b90",
+  "path": "browser-testing-with-devtools",
+  "path_key": "browser-testing-with-devtools",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "addyosmani/agent-skills/browser-testing-with-devtools",
+    "subpath": "skills\\browser-testing-with-devtools",
+    "branch": null
+  }
+}

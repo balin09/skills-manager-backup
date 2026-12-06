@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8dc89148-6fc4-485c-ab8f-4de3f92197de",
+  "path": "continuous",
+  "path_key": "continuous",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/aiblueprinthq/ai-blueprint",
+    "subpath": ".agents\\skills\\continuous",
+    "branch": null
+  }
+}

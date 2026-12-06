@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a991d166-6ac3-43cf-adf1-4cc28f9f1a1a",
+  "path": "orch-fix-defect",
+  "path_key": "orch-fix-defect",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "affaan-m/ecc/orch-fix-defect",
+    "subpath": "skills\\orch-fix-defect",
+    "branch": null
+  }
+}

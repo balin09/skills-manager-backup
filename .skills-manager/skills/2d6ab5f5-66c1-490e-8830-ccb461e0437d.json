@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2d6ab5f5-66c1-490e-8830-ccb461e0437d",
+  "path": "brief-2",
+  "path_key": "brief-2",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/aiblueprinthq/ai-blueprint",
+    "subpath": ".claude\\skills\\brief",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7dd52714-c267-4585-aabe-381997fc4d1f",
+  "path": "super-review",
+  "path_key": "super-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/EricTechPro/super-board",
+    "subpath": "skills\\super-review",
+    "branch": null
+  }
+}

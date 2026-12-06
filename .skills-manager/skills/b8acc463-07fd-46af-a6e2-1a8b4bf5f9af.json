@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b8acc463-07fd-46af-a6e2-1a8b4bf5f9af",
+  "path": "onboard",
+  "path_key": "onboard",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/aiblueprinthq/ai-blueprint",
+    "subpath": ".agents\\skills\\onboard",
+    "branch": null
+  }
+}

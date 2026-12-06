@@ -1,0 +1,18 @@
+N:slides-grab
+D:Generate, visually edit, and export beautiful HTML/CSS presentation decks with agents using slides-grab (NomaDamas, MIT) — the open-source Claude Design alternative and best harness + editor + linter for slides in Claude
+G:slides-grab web capture slide-generation presentation html-slides slide-editor pdf-export pptx-export card-news claude-design-alternative plugin
+U[5]:
+  The user wants to generate a slide deck from a topic or source files and
+  The user wants to **point at a region of a rendered slide and have the agent
+  The user wants a deck in HTML/CSS they can hand-tweak (text, size, bold)
+  The user wants to export a deck — slides-grab pdf (capture or
+  The user is building Instagram-style card news (square 720pt × 720pt)
+S[3]{n,action}:
+  1,Plan — have the agent draft a structured outline from the topic/files
+  2,Design — the agent generates each slide as a self-contained
+  3,5 originals) or slides-grab preview-styles for the visual gallery; then
+R[4]:
+  drawio / mermaid for editable vector diagrams embedded in a slide
+  presentation-builder for packet-first planning + export-target handoff
+  god-tibo-imagen for standalone AI image generation
+  open-design for broad local design-artifact generation

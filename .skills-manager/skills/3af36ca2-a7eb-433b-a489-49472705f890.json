@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3af36ca2-a7eb-433b-a489-49472705f890",
+  "path": "crmecg-clickup-test-actions",
+  "path_key": "crmecg-clickup-test-actions",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

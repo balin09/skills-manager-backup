@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9561c2b9-6da6-4340-9433-7f5bd7fa4e5d",
+  "path": "codebase-documenter-2",
+  "path_key": "codebase-documenter-2",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "mhattingpete/claude-skills-marketplace/codebase-documenter",
+    "subpath": "productivity-skills-plugin\\skills\\codebase-documenter",
+    "branch": null
+  }
+}

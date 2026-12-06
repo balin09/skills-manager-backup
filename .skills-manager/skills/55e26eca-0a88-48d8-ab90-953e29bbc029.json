@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "55e26eca-0a88-48d8-ab90-953e29bbc029",
+  "path": "crm-fiche-workflow",
+  "path_key": "crm-fiche-workflow",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

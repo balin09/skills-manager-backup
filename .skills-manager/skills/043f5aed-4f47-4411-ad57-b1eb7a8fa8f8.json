@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "043f5aed-4f47-4411-ad57-b1eb7a8fa8f8",
+  "path": "cv-builder",
+  "path_key": "cv-builder",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "claude-office-skills/skills/cv-builder",
+    "subpath": "cv-builder",
+    "branch": null
+  }
+}

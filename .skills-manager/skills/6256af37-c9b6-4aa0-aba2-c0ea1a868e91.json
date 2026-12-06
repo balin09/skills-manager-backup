@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6256af37-c9b6-4aa0-aba2-c0ea1a868e91",
+  "path": "autopilot-2",
+  "path_key": "autopilot-2",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/aiblueprinthq/ai-blueprint",
+    "subpath": ".claude\\skills\\autopilot",
+    "branch": null
+  }
+}

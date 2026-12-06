@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3dbbfe35-1250-4129-b58d-828590fdf6a5",
+  "path": "adopt",
+  "path_key": "adopt",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/aiblueprinthq/ai-blueprint",
+    "subpath": ".agents\\skills\\adopt",
+    "branch": null
+  }
+}

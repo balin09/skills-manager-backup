@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cd07d95c-92cc-47b6-aeac-0c01c6d7f8f3",
+  "path": "doctor",
+  "path_key": "doctor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/aiblueprinthq/ai-blueprint",
+    "subpath": ".agents\\skills\\doctor",
+    "branch": null
+  }
+}

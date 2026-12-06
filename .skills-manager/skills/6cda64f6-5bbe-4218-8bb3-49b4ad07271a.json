@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6cda64f6-5bbe-4218-8bb3-49b4ad07271a",
+  "path": "skill-creator",
+  "path_key": "skill-creator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "anthropics/skills/skill-creator",
+    "subpath": "skills\\skill-creator",
+    "branch": null
+  }
+}

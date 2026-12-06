@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0abe4dd4-295b-4c76-92f9-19b764af342a",
+  "path": "ui-documenter",
+  "path_key": "ui-documenter",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

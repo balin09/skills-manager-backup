@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dba8a798-8791-4b74-98d1-77364f964b33",
+  "path": "c4-architecture",
+  "path_key": "c4-architecture",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "softaworks/agent-toolkit/c4-architecture",
+    "subpath": "skills\\c4-architecture",
+    "branch": null
+  }
+}

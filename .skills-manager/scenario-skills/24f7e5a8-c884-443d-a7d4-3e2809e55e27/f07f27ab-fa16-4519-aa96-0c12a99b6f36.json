@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "scenario_id": "24f7e5a8-c884-443d-a7d4-3e2809e55e27",
+  "skill_id": "f07f27ab-fa16-4519-aa96-0c12a99b6f36",
+  "sort_order": 12,
+  "tools": {
+    "antigravity": true,
+    "claude_code": true,
+    "codex": true,
+    "deepseek_harness": true,
+    "gemini_cli": true,
+    "github_copilot": true,
+    "hermes": true,
+    "kilo_code": true,
+    "openclaw": true,
+    "opencode": true
+  }
+}

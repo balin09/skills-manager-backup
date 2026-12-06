@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e06c2d9a-51be-49c6-bbd7-be128d0eb6de",
+  "path": "slides-grab",
+  "path_key": "slides-grab",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "akillness/jeo-skills/slides-grab",
+    "subpath": ".agent-skills\\slides-grab",
+    "branch": null
+  }
+}

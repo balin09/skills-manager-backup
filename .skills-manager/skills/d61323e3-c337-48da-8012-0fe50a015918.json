@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d61323e3-c337-48da-8012-0fe50a015918",
+  "path": "super-build",
+  "path_key": "super-build",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/EricTechPro/super-board",
+    "subpath": "skills\\super-build",
+    "branch": null
+  }
+}

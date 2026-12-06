@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e386ef60-55d3-4839-a135-6f98e33fcee8",
+  "path": "crmecg_mep_email_writer",
+  "path_key": "crmecg_mep_email_writer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

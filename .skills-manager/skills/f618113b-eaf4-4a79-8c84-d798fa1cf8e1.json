@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f618113b-eaf4-4a79-8c84-d798fa1cf8e1",
+  "path": "laravel-specialist",
+  "path_key": "laravel-specialist",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "jeffallan/claude-skills/laravel-specialist",
+    "subpath": "plugin\\skills\\laravel-specialist",
+    "branch": null
+  }
+}

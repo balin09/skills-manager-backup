@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cf44ecf2-af3a-4297-ac4f-ceff35d208ce",
+  "path": "laravel-best-practices",
+  "path_key": "laravel-best-practices",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "laravel/boost/laravel-best-practices",
+    "subpath": ".ai\\laravel\\skill\\laravel-best-practices",
+    "branch": null
+  }
+}

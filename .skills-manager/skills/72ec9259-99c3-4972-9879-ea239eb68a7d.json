@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "72ec9259-99c3-4972-9879-ea239eb68a7d",
+  "path": "release",
+  "path_key": "release",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/aiblueprinthq/ai-blueprint",
+    "subpath": ".agents\\skills\\release",
+    "branch": null
+  }
+}

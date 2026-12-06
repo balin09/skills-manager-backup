@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "63dd31c6-856d-449e-a314-70e27c139ada",
+  "path": "scaffold-exercises",
+  "path_key": "scaffold-exercises",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/mattpocock/skills",
+    "subpath": "skills\\misc\\scaffold-exercises",
+    "branch": null
+  }
+}

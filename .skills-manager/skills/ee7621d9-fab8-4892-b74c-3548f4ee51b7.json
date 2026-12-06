@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ee7621d9-fab8-4892-b74c-3548f4ee51b7",
+  "path": "clickup-ticket-creator",
+  "path_key": "clickup-ticket-creator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

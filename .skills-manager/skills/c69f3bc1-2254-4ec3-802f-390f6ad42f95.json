@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c69f3bc1-2254-4ec3-802f-390f6ad42f95",
+  "path": "code-documenter",
+  "path_key": "code-documenter",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "jeffallan/claude-skills/code-documenter",
+    "subpath": "plugin\\skills\\code-documenter",
+    "branch": null
+  }
+}

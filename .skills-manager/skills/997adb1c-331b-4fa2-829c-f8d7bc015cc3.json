@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "997adb1c-331b-4fa2-829c-f8d7bc015cc3",
+  "path": "writing-for-agents",
+  "path_key": "writing-for-agents",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/mattpocock/skills",
+    "subpath": "skills\\productivity\\writing-for-agents",
+    "branch": null
+  }
+}

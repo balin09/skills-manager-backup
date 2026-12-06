@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f9c106ec-b4e7-4c67-b55f-5fae4f254012",
+  "path": "crmecg-refactor",
+  "path_key": "crmecg-refactor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

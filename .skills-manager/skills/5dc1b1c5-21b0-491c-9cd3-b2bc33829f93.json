@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5dc1b1c5-21b0-491c-9cd3-b2bc33829f93",
+  "path": "diagnosing-bugs",
+  "path_key": "diagnosing-bugs",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/mattpocock/skills",
+    "subpath": "skills\\engineering\\diagnosing-bugs",
+    "branch": null
+  }
+}

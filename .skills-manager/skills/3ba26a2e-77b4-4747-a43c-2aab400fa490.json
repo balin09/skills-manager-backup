@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3ba26a2e-77b4-4747-a43c-2aab400fa490",
+  "path": "resume-ats-optimizer",
+  "path_key": "resume-ats-optimizer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "paramchoudhary/resumeskills/resume-ats-optimizer",
+    "subpath": "skills\\resume-ats-optimizer",
+    "branch": null
+  }
+}

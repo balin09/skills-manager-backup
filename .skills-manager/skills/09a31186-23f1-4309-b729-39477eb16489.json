@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "09a31186-23f1-4309-b729-39477eb16489",
+  "path": "codebase-documenter",
+  "path_key": "codebase-documenter",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "ailabs-393/ai-labs-claude-skills/codebase-documenter",
+    "subpath": "dist\\skills\\codebase-documenter",
+    "branch": null
+  }
+}

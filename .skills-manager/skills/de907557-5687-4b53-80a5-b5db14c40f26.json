@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "de907557-5687-4b53-80a5-b5db14c40f26",
+  "path": "brief",
+  "path_key": "brief",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/aiblueprinthq/ai-blueprint",
+    "subpath": ".agents\\skills\\brief",
+    "branch": null
+  }
+}

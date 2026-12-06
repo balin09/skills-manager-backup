@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "47f2e064-b181-4870-a890-b8884b4373a4",
+  "path": "codebase-onboarding",
+  "path_key": "codebase-onboarding",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "affaan-m/ecc/codebase-onboarding",
+    "subpath": "skills\\codebase-onboarding",
+    "branch": null
+  }
+}
