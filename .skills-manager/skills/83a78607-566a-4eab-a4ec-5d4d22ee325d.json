@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "83a78607-566a-4eab-a4ec-5d4d22ee325d",
+  "path": "setup-ts-deep-modules",
+  "path_key": "setup-ts-deep-modules",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/mattpocock/skills.git",
+    "subpath": "skills\\in-progress\\setup-ts-deep-modules",
+    "branch": null
+  }
+}

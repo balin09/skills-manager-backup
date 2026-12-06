@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "91c5d7f4-75b4-4cb8-8adc-c72637641cd4",
+  "path": "dispatching-parallel-agents",
+  "path_key": "dispatching-parallel-agents",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/obra/superpowers.git",
+    "subpath": "skills\\dispatching-parallel-agents",
+    "branch": null
+  }
+}

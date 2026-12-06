@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f2244391-fbcb-4fde-ac9e-478b23229e6c",
+  "path": "principle-redesign-from-first-principles",
+  "path_key": "principle-redesign-from-first-principles",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/backnotprop/pstack.git",
+    "subpath": "skills\\principle-redesign-from-first-principles",
+    "branch": null
+  }
+}

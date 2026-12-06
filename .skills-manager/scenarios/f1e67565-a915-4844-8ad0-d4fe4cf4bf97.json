@@ -1,8 +1,0 @@
-{
-  "schema_version": 1,
-  "scenario_id": "f1e67565-a915-4844-8ad0-d4fe4cf4bf97",
-  "name": "ai-blueprint",
-  "description": null,
-  "icon": "flask-conical",
-  "sort_order": 999
-}

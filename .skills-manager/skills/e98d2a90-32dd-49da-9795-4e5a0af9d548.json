@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e98d2a90-32dd-49da-9795-4e5a0af9d548",
+  "path": "research",
+  "path_key": "research",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/mattpocock/skills.git",
+    "subpath": "skills\\engineering\\research",
+    "branch": null
+  }
+}

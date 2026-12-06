@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7ef20cda-6fa7-4904-8e22-bd54f2d3c719",
+  "path": "improve-codebase-architecture",
+  "path_key": "improve-codebase-architecture",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/mattpocock/skills.git",
+    "subpath": "skills\\engineering\\improve-codebase-architecture",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "31e1b29b-e570-4e03-8616-f47e4e516ee8",
+  "path": "principle-explain-the-number",
+  "path_key": "principle-explain-the-number",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/backnotprop/pstack.git",
+    "subpath": "skills\\principle-explain-the-number",
+    "branch": null
+  }
+}

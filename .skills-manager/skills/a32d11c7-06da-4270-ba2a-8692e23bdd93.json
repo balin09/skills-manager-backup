@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a32d11c7-06da-4270-ba2a-8692e23bdd93",
+  "path": "test-driven-development",
+  "path_key": "test-driven-development",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/obra/superpowers.git",
+    "subpath": "skills\\test-driven-development",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4ddf7af1-9d4e-46d5-8c0c-37b41f54f760",
+  "path": "code-review",
+  "path_key": "code-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/mattpocock/skills.git",
+    "subpath": "skills\\engineering\\code-review",
+    "branch": null
+  }
+}

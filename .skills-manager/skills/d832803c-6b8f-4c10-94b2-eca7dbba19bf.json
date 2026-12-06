@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d832803c-6b8f-4c10-94b2-eca7dbba19bf",
+  "path": "ask-matt",
+  "path_key": "ask-matt",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/mattpocock/skills.git",
+    "subpath": "skills\\engineering\\ask-matt",
+    "branch": null
+  }
+}

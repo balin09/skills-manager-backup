@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9b4bec5a-c74b-4aec-952d-2d38c3545b6c",
+  "path": "wizard",
+  "path_key": "wizard",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/mattpocock/skills.git",
+    "subpath": "skills\\engineering\\wizard",
+    "branch": null
+  }
+}

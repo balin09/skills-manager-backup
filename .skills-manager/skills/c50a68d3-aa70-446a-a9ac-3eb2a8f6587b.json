@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c50a68d3-aa70-446a-a9ac-3eb2a8f6587b",
+  "path": "diagnosing-superpowers",
+  "path_key": "diagnosing-superpowers",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/obra/superpowers.git",
+    "subpath": "skills\\diagnosing-superpowers",
+    "branch": null
+  }
+}

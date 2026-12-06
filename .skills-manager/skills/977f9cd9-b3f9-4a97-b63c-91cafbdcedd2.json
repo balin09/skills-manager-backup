@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "977f9cd9-b3f9-4a97-b63c-91cafbdcedd2",
+  "path": "sharpen",
+  "path_key": "sharpen",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/backnotprop/pstack.git",
+    "subpath": "skills\\sharpen",
+    "branch": null
+  }
+}

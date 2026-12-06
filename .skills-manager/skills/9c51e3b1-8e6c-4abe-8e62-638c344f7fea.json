@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9c51e3b1-8e6c-4abe-8e62-638c344f7fea",
+  "path": "show-me-your-work",
+  "path_key": "show-me-your-work",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/backnotprop/pstack.git",
+    "subpath": "skills\\show-me-your-work",
+    "branch": null
+  }
+}

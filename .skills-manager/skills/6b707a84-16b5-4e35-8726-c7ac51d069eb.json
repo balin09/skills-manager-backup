@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6b707a84-16b5-4e35-8726-c7ac51d069eb",
+  "path": "correct",
+  "path_key": "correct",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/backnotprop/pstack.git",
+    "subpath": "skills\\correct",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dd5fd12a-b464-44be-bf26-66c85b9e6647",
+  "path": "using-git-worktrees",
+  "path_key": "using-git-worktrees",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/obra/superpowers.git",
+    "subpath": "skills\\using-git-worktrees",
+    "branch": null
+  }
+}

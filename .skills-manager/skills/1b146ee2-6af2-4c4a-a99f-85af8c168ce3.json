@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1b146ee2-6af2-4c4a-a99f-85af8c168ce3",
+  "path": "migrate-to-shoehorn",
+  "path_key": "migrate-to-shoehorn",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/mattpocock/skills.git",
+    "subpath": "skills\\misc\\migrate-to-shoehorn",
+    "branch": null
+  }
+}

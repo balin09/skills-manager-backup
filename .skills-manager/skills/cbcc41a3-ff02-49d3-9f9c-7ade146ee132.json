@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cbcc41a3-ff02-49d3-9f9c-7ade146ee132",
+  "path": "finishing-a-development-branch",
+  "path_key": "finishing-a-development-branch",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/obra/superpowers.git",
+    "subpath": "skills\\finishing-a-development-branch",
+    "branch": null
+  }
+}

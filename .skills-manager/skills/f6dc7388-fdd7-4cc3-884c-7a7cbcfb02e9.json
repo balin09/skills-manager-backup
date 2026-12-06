@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f6dc7388-fdd7-4cc3-884c-7a7cbcfb02e9",
+  "path": "arena",
+  "path_key": "arena",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/backnotprop/pstack.git",
+    "subpath": "skills\\arena",
+    "branch": null
+  }
+}

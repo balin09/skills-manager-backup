@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6cfc8bd3-953f-4067-8368-2714bbe4591c",
+  "path": "principle-laziness-protocol",
+  "path_key": "principle-laziness-protocol",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/backnotprop/pstack.git",
+    "subpath": "skills\\principle-laziness-protocol",
+    "branch": null
+  }
+}

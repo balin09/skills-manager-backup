@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e163ac11-1099-4af3-993c-f48b0413224c",
+  "path": "reflect",
+  "path_key": "reflect",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/backnotprop/pstack.git",
+    "subpath": "skills\\reflect",
+    "branch": null
+  }
+}

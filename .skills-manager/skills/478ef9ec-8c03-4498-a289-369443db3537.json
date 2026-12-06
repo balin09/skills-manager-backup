@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "478ef9ec-8c03-4498-a289-369443db3537",
+  "path": "poteto-help",
+  "path_key": "poteto-help",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/backnotprop/pstack.git",
+    "subpath": "skills\\poteto-help",
+    "branch": null
+  }
+}

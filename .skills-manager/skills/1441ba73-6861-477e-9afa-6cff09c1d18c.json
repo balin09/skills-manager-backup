@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1441ba73-6861-477e-9afa-6cff09c1d18c",
+  "path": "teach-2",
+  "path_key": "teach-2",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/backnotprop/pstack.git",
+    "subpath": "skills\\teach",
+    "branch": null
+  }
+}

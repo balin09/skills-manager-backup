@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "27a1ff31-d195-4ade-882a-ae491a880a2f",
+  "path": "principle-minimize-reader-load",
+  "path_key": "principle-minimize-reader-load",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/backnotprop/pstack.git",
+    "subpath": "skills\\principle-minimize-reader-load",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "935b14a3-8a94-4c34-998f-4899f9b0ec9e",
+  "path": "brainstorming",
+  "path_key": "brainstorming",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/obra/superpowers.git",
+    "subpath": "skills\\brainstorming",
+    "branch": null
+  }
+}

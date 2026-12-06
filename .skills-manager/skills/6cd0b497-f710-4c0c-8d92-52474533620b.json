@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6cd0b497-f710-4c0c-8d92-52474533620b",
+  "path": "implement-spec",
+  "path_key": "implement-spec",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/mattpocock/skills.git",
+    "subpath": "skills\\engineering\\implement-spec",
+    "branch": null
+  }
+}

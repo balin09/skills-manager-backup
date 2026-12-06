@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8c8cefd6-c5af-418d-a416-3a94936aaa0b",
+  "path": "to-questionnaire",
+  "path_key": "to-questionnaire",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/mattpocock/skills.git",
+    "subpath": "skills\\productivity\\to-questionnaire",
+    "branch": null
+  }
+}

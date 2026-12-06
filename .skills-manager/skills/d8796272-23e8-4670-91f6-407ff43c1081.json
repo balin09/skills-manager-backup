@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d8796272-23e8-4670-91f6-407ff43c1081",
+  "path": "architect",
+  "path_key": "architect",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/backnotprop/pstack.git",
+    "subpath": "skills\\architect",
+    "branch": null
+  }
+}

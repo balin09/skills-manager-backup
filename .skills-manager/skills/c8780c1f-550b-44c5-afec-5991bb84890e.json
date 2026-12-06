@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c8780c1f-550b-44c5-afec-5991bb84890e",
+  "path": "how",
+  "path_key": "how",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/backnotprop/pstack.git",
+    "subpath": "skills\\how",
+    "branch": null
+  }
+}

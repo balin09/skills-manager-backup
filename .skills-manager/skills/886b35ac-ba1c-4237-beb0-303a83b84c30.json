@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "886b35ac-ba1c-4237-beb0-303a83b84c30",
+  "path": "perfect-docs",
+  "path_key": "perfect-docs",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/mattpocock/skills.git",
+    "subpath": "skills\\in-progress\\perfect-docs",
+    "branch": null
+  }
+}

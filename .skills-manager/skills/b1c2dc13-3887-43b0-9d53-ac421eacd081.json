@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b1c2dc13-3887-43b0-9d53-ac421eacd081",
+  "path": "setup-pstack",
+  "path_key": "setup-pstack",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/backnotprop/pstack.git",
+    "subpath": "skills\\setup-pstack",
+    "branch": null
+  }
+}
