@@ -9,6 +9,7 @@
     "type": "skillssh",
     "ref": "github/awesome-copilot/oo-component-documentation",
     "subpath": "skills\\oo-component-documentation",
-    "branch": null
+    "branch": null,
+    "revision": "ea868734db309b254d2aad21a2e6bc04b71f2304"
   }
 }

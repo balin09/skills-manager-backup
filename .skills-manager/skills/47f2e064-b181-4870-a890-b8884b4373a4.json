@@ -9,6 +9,7 @@
     "type": "skillssh",
     "ref": "affaan-m/ecc/codebase-onboarding",
     "subpath": "skills\\codebase-onboarding",
-    "branch": null
+    "branch": null,
+    "revision": "b5aa19e15c8fd370319ea22f8d1104d42aa0af34"
   }
 }

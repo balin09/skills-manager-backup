@@ -9,6 +9,7 @@
     "type": "skillssh",
     "ref": "laravel/boost/laravel-best-practices",
     "subpath": ".ai\\laravel\\skill\\laravel-best-practices",
-    "branch": null
+    "branch": null,
+    "revision": "311a2f2c06400daf1136d1179ca3d8457094476c"
   }
 }

@@ -8,7 +8,8 @@
   "source": {
     "type": "skillssh",
     "ref": "jeffallan/claude-skills/laravel-specialist",
-    "subpath": "plugin\\skills\\laravel-specialist",
-    "branch": null
+    "subpath": "plugin/skills/laravel-specialist",
+    "branch": null,
+    "revision": "2a775921812cc1621a104c29adc2a72d0d243b9d"
   }
 }

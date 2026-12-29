@@ -1,0 +1,15 @@
+{
+  "name": "crm-demo-producer",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Scenario-driven, narrated product demo videos of the CRMECG CRM.",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "produce": "node scripts/produce.mjs"
+  },
+  "dependencies": {
+    "msedge-tts": "2.1.1",
+    "playwright": "1.61.1"
+  }
+}

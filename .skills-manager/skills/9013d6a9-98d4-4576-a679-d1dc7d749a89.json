@@ -9,6 +9,7 @@
     "type": "git",
     "ref": "https://github.com/backnotprop/pstack.git",
     "subpath": "skills\\principle-sequence-verifiable-units",
-    "branch": null
+    "branch": null,
+    "revision": "dc8edf6e5e0dcff3bfd5ab6e4390916df0ad0c44"
   }
 }

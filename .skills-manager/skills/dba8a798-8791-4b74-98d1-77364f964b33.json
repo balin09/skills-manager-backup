@@ -9,6 +9,7 @@
     "type": "skillssh",
     "ref": "softaworks/agent-toolkit/c4-architecture",
     "subpath": "skills\\c4-architecture",
-    "branch": null
+    "branch": null,
+    "revision": "3027f20f3181758385a1bb8c022d4041dfb4de84"
   }
 }

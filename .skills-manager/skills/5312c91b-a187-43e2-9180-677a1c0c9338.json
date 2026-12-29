@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5312c91b-a187-43e2-9180-677a1c0c9338",
+  "path": "crm-demo-producer",
+  "path_key": "crm-demo-producer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

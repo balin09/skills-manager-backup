@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6772fa37-57dc-462e-8df2-2b11bf5963f2",
+  "path": "course-library-curator",
+  "path_key": "course-library-curator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

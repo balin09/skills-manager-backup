@@ -9,6 +9,7 @@
     "type": "skillssh",
     "ref": "zbruhnke/claude-code-starter/explain-code",
     "subpath": ".claude\\skills\\explain-code",
-    "branch": null
+    "branch": null,
+    "revision": "6b95b88bf2e8f8968fa31cac5fbd210a582daddf"
   }
 }

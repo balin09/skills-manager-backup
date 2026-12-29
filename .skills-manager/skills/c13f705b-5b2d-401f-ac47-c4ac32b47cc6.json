@@ -9,6 +9,7 @@
     "type": "skillssh",
     "ref": "oocx/tfplan2md/arc42-documentation",
     "subpath": ".agents\\skills\\arc42-documentation",
-    "branch": null
+    "branch": null,
+    "revision": "1f28922146eab1f8927847c4eb18dbc7cea3cf32"
   }
 }

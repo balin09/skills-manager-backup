@@ -9,6 +9,7 @@
     "type": "skillssh",
     "ref": "inkeep/open-knowledge-skills/codebase-wiki",
     "subpath": "skills\\starter-packs\\codebase-wiki\\codebase-wiki",
-    "branch": null
+    "branch": null,
+    "revision": "30eb01c901acdff9b117fa1fd65b31cf0d76f186"
   }
 }

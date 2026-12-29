@@ -1,0 +1,4 @@
+{
+  "baseUrl": "https://crm_ecg.io",
+  "allowedHosts": ["crm_ecg.io", "crmecg.test", "localhost", "127.0.0.1"]
+}

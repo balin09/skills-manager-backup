@@ -1,0 +1,63 @@
+{
+  "cookies": [
+    {
+      "name": "expireTime",
+      "value": "Tue Dec 22 2026 13:42:02 GMT+0100 (Central European Standard Time)",
+      "domain": "crm_ecg.io",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "PHPDEBUGBAR_STACK_DATA",
+      "value": "%5B%5D",
+      "domain": "crm_ecg.io",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "XSRF-TOKEN",
+      "value": "eyJpdiI6Imdub0Y2T2h1TnhUOFZLMVRXRGZla1E9PSIsInZhbHVlIjoiOGVjSmxxbFBtVlVJYnhGbTBadHJMUzRPZUE1VDJ6cGpCNlRLbExZZXJNVGRCMFFjeHFpUUN1dmF3cjQrZHJ5amNrQWQ1VVhJTWE2bE1Oc3V3Wit3TmRGSWFWdnRRTTN4c3lMc0Y0YnY3cXNTbG0xYUl4UzhBUFJnRjBQZlNaWjYiLCJtYWMiOiIxYWQzMjk4ZTIyMTAxNGIxOGZmNjQ4MTdiMGU2YTQzNzBlN2U3OGZkZmQzYTA1ZjhhMTk1MjI0NjRlMjU0MWEyIiwidGFnIjoiIn0%3D",
+      "domain": "crm_ecg.io",
+      "path": "/",
+      "expires": 1798539722.562597,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "crmv2_session",
+      "value": "eyJpdiI6InV4VFRyVXNWVEpJSi9La05POTlGNHc9PSIsInZhbHVlIjoiUkY1N2gzdUFHY0s3ZzFWWmx4djN0UGtERkF2aDBML0tyR0YvRFk0RGtYaE9qQnNxY1VQTmhPZ0p4dXFsTEVsMTU4WDRqL1A1TW9uRU13QTZkK2FFTFpEQmUrQnBLZktYQ05TY3ZBRCtPSE1aOTMyeHFPejErR3VsRktTaDNDU3kiLCJtYWMiOiIzNzliMGEyZjVkMTcyNzEyOTlkZTE3ZjBlYzI0ZGRhYTBiY2MxZTllMWJmMGQ3MThjYTU1MjRmYzljOTZhOTViIiwidGFnIjoiIn0%3D",
+      "domain": "crm_ecg.io",
+      "path": "/",
+      "expires": 1798539722.562713,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": [
+    {
+      "origin": "https://crm_ecg.io",
+      "localStorage": [
+        {
+          "name": "phpdebugbar-height",
+          "value": "301"
+        },
+        {
+          "name": "phpdebugbar-visible",
+          "value": "0"
+        },
+        {
+          "name": "pusherTransportTLS",
+          "value": "{\"timestamp\":1797939723318,\"transport\":\"ws\",\"latency\":930}"
+        }
+      ]
+    }
+  ]
+}

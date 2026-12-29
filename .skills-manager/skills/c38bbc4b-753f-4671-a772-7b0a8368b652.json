@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c38bbc4b-753f-4671-a772-7b0a8368b652",
+  "path": "pr-review",
+  "path_key": "pr-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

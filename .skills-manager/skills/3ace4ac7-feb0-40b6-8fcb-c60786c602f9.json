@@ -9,6 +9,7 @@
     "type": "skillssh",
     "ref": "affaan-m/ecc/laravel-tdd",
     "subpath": "skills\\laravel-tdd",
-    "branch": null
+    "branch": null,
+    "revision": "b5aa19e15c8fd370319ea22f8d1104d42aa0af34"
   }
 }

@@ -1,0 +1,26 @@
+{
+  "meta": {
+    "title": "",
+    "mode": "module",
+    "audience": "equipes",
+    "context": "",
+    "language": "fr",
+    "sources": { "pr": null, "clickup": null, "handoffs": [], "branch": null }
+  },
+  "privacy": {
+    "maskPatterns": ["email", "phone", "iban"],
+    "maskSelectors": [],
+    "maskTexts": []
+  },
+  "steps": [
+    {
+      "id": "intro",
+      "kind": "card",
+      "title": "Introduction",
+      "objective": "",
+      "card": { "kicker": "", "heading": "", "subheading": "", "bullets": [] },
+      "narration": { "text": "" },
+      "timing": { "pause_before": 0.6, "pause_after": 1.0 }
+    }
+  ]
+}

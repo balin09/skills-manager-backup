@@ -9,6 +9,7 @@
     "type": "skillssh",
     "ref": "addyosmani/agent-skills/browser-testing-with-devtools",
     "subpath": "skills\\browser-testing-with-devtools",
-    "branch": null
+    "branch": null,
+    "revision": "702dac3bb2282d8c88c003acb15070e21331cd08"
   }
 }

@@ -9,6 +9,7 @@
     "type": "skillssh",
     "ref": "ailabs-393/ai-labs-claude-skills/codebase-documenter",
     "subpath": "dist\\skills\\codebase-documenter",
-    "branch": null
+    "branch": null,
+    "revision": "1a12bc7aadcc7b211f77a7455db454b77a71f827"
   }
 }

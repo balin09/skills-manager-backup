@@ -1,0 +1,48 @@
+{
+  "baseUrl": "http://crmecg.test",
+  "allowedHosts": ["crmecg.test", "localhost", "127.0.0.1"],
+  "productionsRoot": "D:/CRM-All/demo-productions",
+  "authStatePath": ".auth/storage-state.json",
+  "loginPathPattern": "/login",
+  "ffmpegPath": "auto",
+  "ffprobePath": "auto",
+
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "crf": 18,
+    "fade": 0.4
+  },
+
+  "voice": {
+    "provider": "edge",
+    "fr": { "voice": "fr-FR-DeniseNeural", "rate": "+0%", "pitch": "+0Hz" },
+    "en": { "voice": "en-US-AvaNeural", "rate": "+0%", "pitch": "+0Hz" }
+  },
+
+  "audio": {
+    "loudnorm": true,
+    "music": { "path": null, "volume": 0.08 }
+  },
+
+  "interaction": {
+    "mouseSpeed": 1.0,
+    "typingDelayMs": [55, 140],
+    "hoverBeforeClickMs": [250, 450],
+    "settleAfterLoadMs": 600,
+    "readyTimeoutMs": 20000
+  },
+
+  "timing": {
+    "defaultPauseBefore": 0.8,
+    "defaultPauseAfter": 1.2,
+    "wordsPerSecond": 2.6
+  },
+
+  "safety": {
+    "blockWrites": true,
+    "allowWritePatterns": ["/is-authorized/"],
+    "maskPatterns": ["email", "phone", "iban"]
+  }
+}

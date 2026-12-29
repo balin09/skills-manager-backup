@@ -9,6 +9,7 @@
     "type": "skillssh",
     "ref": "github/awesome-copilot/project-workflow-analysis-blueprint-generator",
     "subpath": "skills\\project-workflow-analysis-blueprint-generator",
-    "branch": null
+    "branch": null,
+    "revision": "ea868734db309b254d2aad21a2e6bc04b71f2304"
   }
 }

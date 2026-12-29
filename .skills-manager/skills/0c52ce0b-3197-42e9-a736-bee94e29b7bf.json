@@ -9,6 +9,7 @@
     "type": "skillssh",
     "ref": "samzong/samzong/codewiki-generator",
     "subpath": "skills\\codewiki-generator",
-    "branch": null
+    "branch": null,
+    "revision": "3f624400e2c9e71cb68667b986235ed36dc8ade5"
   }
 }

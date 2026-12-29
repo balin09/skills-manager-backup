@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "skill_id": "048a268e-de9a-4031-88c5-90554e5be441",
+  "path": "write-feature-docs",
+  "path_key": "write-feature-docs",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "warpdotdev/common-skills/write-feature-docs",
+    "subpath": ".agents/skills/write-feature-docs",
+    "branch": null,
+    "revision": "9b5c6382de5459fcb7aeb9a8de4aa9bb9a821e9d"
+  }
+}
